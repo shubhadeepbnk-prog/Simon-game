@@ -14,7 +14,7 @@ audioPlay("sounds/"+userChoosenColor+".mp3")
 animatePress(userChoosenColor);
 checkAnswer(userClickedPattern.length-1);
 })
-$(document).keypress(function(){
+$(document).on("keypress",function(){
   if(!started){
   $("h1").text("level"+level);
   nextSequence();
@@ -64,3 +64,10 @@ function startOver(){
  userClickedPattern=[];
   started=false
 }
+function help(){
+  alert("First tab any key of keyboard to start the game.Then color button will flash one by one.Lets assume red blinks first,then tap red.Suppose then green flashes,tap red and then green.You have to remember the color sequence from level 1 to current level and tap the buttons according to that sequence");
+}
+document.querySelector(".help").addEventListener("click",function help(){
+  alert("First tab any key of keyboard to start the game.Then color button will flash one by one.Lets assume red blinks first,then tap red.Suppose then green flashes,tap red and then green.You have to remember the color sequence from level 1 to current level and tap the buttons according to that sequence");
+}
+)
